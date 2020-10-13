@@ -11,7 +11,7 @@ git clone https://github.com/mahavirj/zephyr.git --branch feature/esp32_networki
 west init
 west update
 ```
-Note: This should clone required base sdk for ESP32 at `/path/to/zephyrproject/modules/hal/espressif`
+Note: This should clone required [base-sdk](https://github.com/mahavirj/hal_espressif) for ESP32 at `/path/to/zephyrproject/modules/hal/espressif`
 
 ### Download toolchain
 
