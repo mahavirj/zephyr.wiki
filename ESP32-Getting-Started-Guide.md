@@ -23,6 +23,7 @@ MacOS: https://dl.espressif.com/dl/xtensa-esp32-elf-gcc8_2_0-esp-2020r2-macos.ta
 ### Setup environment variables
 
 ```
+cd zephyr
 export ZEPHYR_TOOLCHAIN_VARIANT="espressif"
 export ESPRESSIF_TOOLCHAIN_PATH="/path/to/xtensa-esp32-elf/esp-2020r2-8.2.0/xtensa-esp32-elf/"
 export ESP_IDF_PATH="/path/to/zephyrproject/modules/hal/espressif"
